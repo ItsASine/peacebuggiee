@@ -285,7 +285,7 @@ img, p strong, #userLookupText strong, #userLookupCollections strong {
 .ul__Sukari::after, .ul__Ombretta::after, .ul__Sʼmore::after, .ul__Cirera::after, .ul__Asparago::after, 
 .ul__Vete::after, .ul__Patiserie::after, .ul__Bagatela::after, .ul__Ayaba::after, .ul__Sharie::after, 
 .ul__Hagakure::after, .ul__Stuffis::after, .ul__Icecubed::after, .ul__Echostone::after, .ul__Pepperwood::after, 
-.ul__Marlena::after, .ul__Zakhar::after {
+.ul__Marlena::after, .ul__Zakhar::after, .ul__Moonhaze::after, .ul__Nightflame::after {
     background-size: 65px 65px;
     display: flex;
     padding: 8px;
@@ -528,6 +528,9 @@ img, p strong, #userLookupText strong, #userLookupCollections strong {
 .ul__𝙼𝚒𝚍𝚗𝚒𝚐𝚑𝚝𝚜::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/angelpuss_nebula.gif)
     }
+.ul__Moonhaze::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/greeble_silver.gif)
+    }
 .ul__Mortisha::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/pikis_black.gif)
     }
@@ -539,6 +542,9 @@ img, p strong, #userLookupText strong, #userLookupCollections strong {
     }
 .ul__Namunu::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/felf_chocolate.gif)
+    }
+.ul__Nightflame::after {
+    background-image: url(https://grundoscafe.b-cdn.net/items/feloreena_mutant.gif)
     }
 .ul__Notation::after {
     background-image: url(https://grundoscafe.b-cdn.net/items/baby_mundo.gif)
