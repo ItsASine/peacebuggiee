@@ -285,7 +285,7 @@ img, p strong, #userLookupText strong, #userLookupCollections strong {
 .ul__Sukari::after, .ul__Ombretta::after, .ul__Sʼmore::after, .ul__Cirera::after, .ul__Asparago::after, 
 .ul__Vete::after, .ul__Patiserie::after, .ul__Bagatela::after, .ul__Ayaba::after, .ul__Sharie::after, 
 .ul__Hagakure::after, .ul__Stuffis::after, .ul__Icecubed::after, .ul__Echostone::after, .ul__Pepperwood::after, 
-.ul__Marlena::after, .ul__Zakhar::after, .ul__Moonhaze::after, .ul__Nightflame::after {
+.ul__Marlena::after, .ul__Zakhar::after, .ul__Moonhaze::after, .ul__Nightflame::after, {
     background-size: 65px 65px;
     display: flex;
     padding: 8px;
