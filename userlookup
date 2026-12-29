@@ -1,30 +1,264 @@
-.ul__𝐿𝑜𝓋𝑒𝓇::after, .ul__Philippe::after, .ul__Portokali::after, .ul__Roselia::after, .ul__Vafele::after, 
-.ul__Cerasus::after, .ul__Ashido::after, .ul__Xyris::after, .ul__Truffa::after, .ul__Terpsichore::after, 
-.ul__Linguini::after, .ul__Giulia::after, .ul__Gazea::after, .ul__Wondere::after, .ul__Avra::after, 
-.ul__Fortnight::after, .ul__Italia::after, .ul__Melpomene::after, .ul__Adella::after, .ul__Vigilante::after, 
-.ul__Andrina::after, .ul__Opa::after, .ul__Volume::after, .ul__Estai::after, .ul__Mortisha::after, .ul__Bookshop::after, 
-.ul__Orkidea::after, .ul__Thrillers::after, .ul__Wildcard::after, .ul__Hiza::after, .ul__Enchilada::after, 
-.ul__Vendula::after, .ul__Horology::after, .ul__Polyhymnia::after, .ul__Arista::after, .ul__Alberto::after, 
-.ul__Pluvia::after, .ul__Anthology::after, .ul__Solandis::after, .ul__Petronella::after, .ul__Pomona::after, 
-.ul__𝙴𝚟𝚎𝚛𝚖𝚘𝚛𝚎::after, .ul__Adventureland::after, .ul__Derry::after, .ul__Arconia::after, .ul__Euterpe::after, 
-.ul__Grimms::after, .ul__Xyris::after, .ul__Atha::after, .ul__Palermo::after, .ul__Catania::after, .ul__B11::after, 
-.ul__Starmaker::after, .ul__Astrophile::after, .ul__Palo::after, .ul__Selenophile::after, .ul__Unfortunate::after, 
-.ul__Romantasy::after, .ul__Brees::after, .ul__Merryweather::after, .ul__🏀::after, .ul__Chapter::after, 
-.ul__Parchment::after, .ul__Mozambique::after, .ul__Sepetys::after, .ul__Calligraphy::after, .ul__Solrock::after, 
-.ul__Lunatone::after, .ul__Judgment::after, .ul__Aladar::after, .ul__Drizella::after, .ul__Shemage::after, 
-.ul__Buchanan::after, .ul__Fergus::after, .ul__Elinore::after, .ul__Tianna::after, .ul__Atta::after, .ul__𝘍𝘦𝘢𝘳𝘭𝘦𝘴𝘴::after, 
-.ul__Mangiare::after, .ul__Amorodo::after, .ul__Tib::after, .ul__Woodmont::after, .ul__Kafe::after, 
-.ul__The.Villain::after, .ul__Wineglass::after, .ul__Stick.Season::after, .ul__Crims::after, .ul__Orkidea::after, 
-.ul__Westerly::after, .ul__Storia::after, .ul__Deliria::after, .ul__Chokola::after, .ul__Brontide::after, 
-.ul__𝙵𝚘𝚕𝚔𝚕𝚘𝚛𝚎::after, .ul__Kismat::after, .ul__⚾::after, .ul__Merelle::after, .ul__Witching::after, .ul__𝙼𝚒𝚍𝚗𝚒𝚐𝚑𝚝𝚜::after, 
-.ul__Halpert::after, .ul__Tazeeki::after, .ul__Clamperle::after, .ul__ℜ𝔢𝔭𝔲𝔱𝔞𝔱𝔦𝔬𝔫::after, .ul__𝐏𝐨𝐞𝐭::after, 
-.ul__Biscottu::after, .ul__Apathetically::after, .ul__Bonedust::after, .ul__Namunu::after, .ul__Beesly::after,
-.ul__🏈::after, .ul__Venezuela::after, .ul__Nabiu::after, .ul__Uzo::after, .ul__Notation::after, 
-.ul__Wanderings::after, .ul__Bardugo::after, .ul__Roxbury::after, .ul__Tuga::after, .ul__Flenderson::after, 
-.ul__Sukari::after, .ul__Ombretta::after, .ul__Sʼmore::after, .ul__Cirera::after, .ul__Asparago::after, 
-.ul__Vete::after, .ul__Patiserie::after, .ul__Bagatela::after, .ul__Ayaba::after, .ul__Sharie::after, 
-.ul__Hagakure::after, .ul__Stuffis::after, .ul__Icecubed::after, .ul__Echostone::after, .ul__Pepperwood::after, 
-.ul__Marlena::after, .ul__Zakhar::after {
+@import url(https://fonts.cdnfonts.com/css/mariangelica);
+#gc_banner {
+    display: none
+    }
+#n, #m, hr, .tt, .hdr, #mb, .h, .banner, .sb, #bottomban, .loggedIn, .loggedIn font, .loggedIn b, #sb_side, #sb_edge, #sb_top, #page_footer, #aio_sidebar, .small-image ul--linkimg ul--tradesimg {
+    display: none !important
+    }
+body {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(https://i.imgur.com/ulNTTxv.png);
+    background-attachment: fixed
+    }
+#userLookupContent {
+    width: fit-content;
+    height: auto
+    }
+#userLookupPets {
+    margin: auto;
+    margin-top: 20px
+    }
+#page_content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+    width: 620px;
+    height: auto
+    }
+#userLookupInfo, #userLookupLinks, #userLookupPets, #userLookupSiteTrophies, #userLookupGameTrophies, #userLookupDesc {
+    background-color: #fff;
+    border: 1px solid #45210D;
+    padding: 30px;
+    border-radius: 22px;
+    width: 615px
+    }
+#userLookupPets {
+    margin-top: -1px
+    }
+body, p, #lookup, #userLookupLinks, a:link#gamelink {
+    font: 12px calibri, verdana;
+    line-height: 1.2;
+    color: #666;
+    text-align: left;
+    text-transform: lowercase
+    }
+span.ul--gametrophyname, strong.ul--gametrophyname, strong.ul--sitetrophyname {
+    font: 10px calibri, verdana;
+    text-decoration: none;
+    text-transform: lowercase;
+    font-weight: 500
+    }
+.ul__gametrophy, .ul__sitetrophy {
+    height: 90px;
+    width: 90px;
+    padding: 2px
+    }
+a, a b, #userReportBlock input {
+    letter-spacing: 1px;
+    color: #E15B41 !important;
+    font: 11px calibri, verdana;
+    text-decoration: none;
+    text-transform: lowercase;
+    font-weight: 500
+    }
+p a:hover, a:hover {
+    color: #b65f76 !important
+    }
+img, p strong, #userLookupText strong, #userLookupCollections strong {
+    font: normal 13px consolas, didot !important;
+    line-height: 1.2;
+    color: #45210D !important;
+    text-align: center !important;
+    letter-spacing: 1px
+    }
+#userPetList {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    column-gap: 10px;
+    row-gap: 10px
+    }
+#userPetList img {
+    height: 115px;
+    width: 114px;
+    padding: 2px;
+    opacity: 0.85
+    }
+#userPetList img:hover {
+    opacity: 1
+    }
+#userLookupGameTrophies img, #userLookupSiteTrophies img {
+    height: 60px;
+    width: 60px;
+    padding: 2px
+    }
+.ul__neofriend .ul--linktext, .ul__neomail .ul--linktext {
+    visibility: hidden;
+    font-size: 0 !important
+    }
+.ul__neomail .ul--linktext::after {
+    content: "neomail" !important;
+    visibility: visible !important;
+    font-size: 11px
+    }
+.ul__neofriend .ul--linktext::after {
+    content: "neofriend" !important;
+    visibility: visible !important;
+    font-size: 11px
+    }
+.ul__link {
+    align-items: center;
+    justify-content: space-evenly;
+    display: flex;
+    flex-direction: column;
+    height: 30px;
+    width: 60px;
+    padding: 15px
+    }
+.ul--scoresimg, .ul--auctionsimg, .ul--neogramimg, .ul--tradesimg, .ul--wishlistimg, .ul--neomailimg, .ul--neofriendimg {
+    height: 35px;
+    width: auto
+    }
+.ul--tradesimg {
+    content: url(https://grundoscafe.b-cdn.net/items/kadoatie_gargarox.gif)
+    }
+.ul--neogramimg {
+    content: url(https://grundoscafe.b-cdn.net/items/juma_brown.gif)
+    }
+.ul--auctionsimg {
+    content: url(https://grundoscafe.b-cdn.net/items/ipnib_green.gif)
+    }
+.ul--wishlistimg {
+    content: url(https://grundoscafe.b-cdn.net/items/petpet_des_nuk.gif)
+    }
+.ul--scoresimg {
+    content: url(https://grundoscafe.b-cdn.net/items/hall_petpet_fuzz.gif)
+    }
+.ul--neomailimg {
+    content: url(https://grundoscafe.b-cdn.net/items/krawkpet_1.gif)
+    }
+.ul--neofriendimg {
+    background: no-repeat center/contain url(https://grundoscafe.b-cdn.net/items/cacto.gif);
+    object-position: -99999px
+    }
+.ul__neofriend {
+    margin-top: -3px
+    }
+.ul--stampsimg {
+    content: url(https://grundoscafe.b-cdn.net/items/coin_book.gif)
+    }
+#userLookupCollections {
+    width: 165px;
+    padding: 50px;
+    margin-left: -50%;
+    margin-bottom: 75%
+    }
+#userLookupCollections img {
+    height: 60px;
+    width: 60px;
+    padding: 1px
+    }
+.ul--stampstext, .ul--avatarstext {
+    text-align: center !important
+    }
+.ul--header img {
+    height: 10px;
+    width: auto;
+    visibility: visible !important
+    }
+.ul--header {
+    visibility: hidden;
+    font-size: 0 !important
+    }
+.ul--sectionheader::before, .ul--sectionheader::after {
+    content: " "
+    }
+.ul--username {
+    content: "ruby" !important;
+    visibility: visible !important;
+    font-size: 80px;
+    font-weight: 400;
+    opacity: 0.8;
+    font-family: "Mariangelica", sans-serif;
+    text-transform: lowercase;
+    letter-spacing: 4px;
+    text-align: center;
+    color: #FEC786;
+    -webkit-text-stroke-width: 0.5px;
+    -webkit-text-stroke-color: #e2aa6a;
+    text-shadow: 2px 2px 5px #fff
+    }
+.ul--petsheader.ul--sectionheader {
+    width: 100%;
+    display: block
+    }
+.ul--petsheader, .ul--sectionheader, .ul--gametrophiesheader ul--sectionheader, .ul--sitetrophiesheader ul--sectionheader {
+    font-family: "Mariangelica", sans-serif;
+    text-transform: lowercase !important;
+    letter-spacing: 3px !important;
+    font-size: 60px;
+    opacity: 0.8;
+    color: #B65F76;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #824f62;
+    text-shadow: 2px 2px 5px #824f62;
+    font-weight: 100 !important
+    }
+.ul--petsheader.ul--sectionheader {
+    width: 100%;
+    display: block
+    }
+.userPetList.margin-1 {
+    display: flex
+    }
+#userPetList {
+    display: block !important
+    }
+#userPetList {
+    /* display: grid; */
+    /* grid-template-columns: 1fr 1fr 1fr 1fr 1fr; */
+    /* column-gap: 10px; */
+    }
+#nav {
+    position: fixed;
+    right: 15px;
+    bottom: 15px
+    }
+#nav a {
+    background: #f6effa;
+    border-radius: 99%;
+    align-items: center;
+    text-align: center;
+    padding: 8px;
+    height: 22px;
+    width: 22px;
+    display: flex;
+    justify-content: space-evenly;
+    opacity: 0.7
+    }
+.ul__Vete img {
+    content: url(https://grundoscafe.b-cdn.net/pets/happy/chia_nugget.gif)
+    }
+.ul__Damico img {
+    content: url(https://grundoscafe.b-cdn.net/pets/happy/lupe_edgy.gif)
+    }
+.ul__Yensid img {
+    content: url(https://grundoscafe.b-cdn.net/pets/happy/lupe_royalboy.gif)
+    }
+.ul__Odete img {
+    content: url(https://grundoscafe.b-cdn.net/pets/happy/lupe_royalgirl.gif)
+    }
+.ul__Cerasus img {
+    content: url(https://grundoscafe.b-cdn.net/pets/happy/lupe_chocolate.gif)
+    }
+.ul__𝐿𝑜𝓋𝑒𝓇::after, .ul__Philippe::after, .ul__Portokali::after, .ul__Roselia::after, .ul__Vafele::after, .ul__Cerasus::after, .ul__Ashido::after, .ul__Xyris::after, .ul__Truffa::after, .ul__Terpsichore::after, .ul__Linguini::after, .ul__Giulia::after, .ul__Gazea::after, .ul__Wondere::after, .ul__Avra::after, .ul__Fortnight::after, .ul__Italia::after, .ul__Melpomene::after, .ul__Adella::after, .ul__Vigilante::after, .ul__Andrina::after, .ul__Opa::after, .ul__Volume::after, .ul__Estai::after, .ul__Mortisha::after, .ul__Bookshop::after, .ul__Orkidea::after, .ul__Thrillers::after, .ul__Wildcard::after, .ul__Hiza::after, .ul__Enchilada::after, .ul__Vendula::after, .ul__Horology::after, .ul__Polyhymnia::after, .ul__Arista::after, .ul__Alberto::after, .ul__Pluvia::after, .ul__Anthology::after, .ul__Solandis::after, .ul__Petronella::after, .ul__Pomona::after, .ul__𝙴𝚟𝚎𝚛𝚖𝚘𝚛𝚎::after, .ul__Adventureland::after, .ul__Derry::after, .ul__Arconia::after, .ul__Euterpe::after, .ul__Grimms::after, .ul__Xyris::after, .ul__Atha::after, .ul__Palermo::after, .ul__Catania::after, .ul__B11::after, .ul__Starmaker::after, .ul__Astrophile::after, .ul__Palo::after, .ul__Selenophile::after, .ul__Unfortunate::after, .ul__Romantasy::after, .ul__Brees::after, .ul__Merryweather::after, .ul__🏀::after, .ul__Chapter::after, .ul__Parchment::after, .ul__Mozambique::after, .ul__Sepetys::after, .ul__Calligraphy::after, .ul__Solrock::after, .ul__Lunatone::after, .ul__Judgment::after, .ul__Aladar::after, .ul__Drizella::after, .ul__Shemage::after, .ul__Buchanan::after, .ul__Fergus::after, .ul__Elinore::after, .ul__Tianna::after, .ul__Atta::after, .ul__𝘍𝘦𝘢𝘳𝘭𝘦𝘴𝘴::after, .ul__Mangiare::after, .ul__Amorodo::after, .ul__Tib::after, .ul__Woodmont::after, .ul__Kafe::after, .ul__The.Villain::after, .ul__Wineglass::after, .ul__Stick.Season::after, .ul__Crims::after, .ul__Orkidea::after, .ul__Westerly::after, .ul__Storia::after, .ul__Deliria::after, .ul__Chokola::after, .ul__Brontide::after, .ul__𝙵𝚘𝚕𝚔𝚕𝚘𝚛𝚎::after, .ul__Kismat::after, .ul__⚾::after, .ul__Merelle::after, .ul__Witching::after, .ul__𝙼𝚒𝚍𝚗𝚒𝚐𝚑𝚝𝚜::after, .ul__Halpert::after, .ul__Tazeeki::after, .ul__Clamperle::after, .ul__ℜ𝔢𝔭𝔲𝔱𝔞𝔱𝔦𝔬𝔫::after, .ul__𝐏𝐨𝐞𝐭::after, .ul__Biscottu::after, .ul__Apathetically::after, .ul__Bonedust::after, .ul__Namunu::after, .ul__Beesly::after, .ul__🏈::after, .ul__Venezuela::after, .ul__Nabiu::after, .ul__Uzo::after, .ul__Notation::after, .ul__Wanderings::after, .ul__Bardugo::after, .ul__Roxbury::after, .ul__Tuga::after, .ul__Flenderson::after, .ul__Sukari::after, .ul__Ombretta::after, .ul__Sʼmore::after, .ul__Cirera::after, .ul__Asparago::after, .ul__Vete::after, .ul__Patiserie::after, .ul__Bagatela::after, .ul__Ayaba::after, .ul__Sharie::after, .ul__Hagakure::after, .ul__Stuffis::after, .ul__Icecubed::after, .ul__Echostone::after, .ul__Pepperwood::after, .ul__Marlena::after, .ul__Zakhar::after {
     background-size: 65px 65px;
     display: flex;
     padding: 8px;
